@@ -1,0 +1,354 @@
+<!doctype html>
+<!--
+  영어회화 표현 노트: Claude가 직접 고치는 파일
+
+  Claude에게:
+  - 새 표현은 아래 id="phrases" 데이터 블록(JSON 배열)의 맨 앞에 한 줄씩 추가해 줘.
+    형식: {"date":"YYYY-MM-DD","kind":"correction" 또는 "new","wrong":"내가 말한 문장 (새 표현이면 빈 문자열)","right":"고친 문장 / 새 표현","meaning":"한국어 뜻","note":"짧은 한국어 설명","example":"자연스러운 영어 예문","mastered":false}
+  - right가 이미 있는 표현이면 새로 넣지 말고 그 줄을 고쳐 줘. 또 틀린 거면 note 앞에 🔁를 붙여.
+  - 내가 "~ 외웠어"라고 하면 그 줄의 mastered를 true로 바꿔 줘.
+  - 데이터 배열 말고 다른 부분(HTML, CSS, 스크립트)은 건드리지 마.
+  - 회사명, 딜, 차주, 금액 같은 업무 정보는 절대 넣지 마.
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영어회화 표현 노트</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Noto+Sans+KR:wght@400;500;700&family=Spectral:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@500&display=swap">
+
+<script id="phrases" type="application/json">
+[
+{"date": "2026-11-15", "kind": "correction", "wrong": "these advices / these feedback", "right": "this advice / this feedback", "meaning": "이 조언 / 이 피드백", "note": "🔁 자주 틀림. advice, feedback 둘 다 셀 수 없는 명사라 s를 못 붙여요. 세려면 a piece of advice", "example": "Thanks, this advice was really helpful.", "mastered": true},
+{"date": "2026-11-15", "kind": "correction", "wrong": "logics", "right": "logic", "meaning": "논리", "note": "🔁 셀 수 없는 명사. 스스로 고쳤어요 ✓", "example": "I don't understand the logic behind this formula.", "mastered": true},
+{"date": "2026-11-15", "kind": "correction", "wrong": "I quite don't get it.", "right": "I don't quite get it.", "meaning": "잘 이해가 안 돼", "note": "quite는 don't 뒤에 와요", "example": "Sorry, I don't quite get what you mean.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "they catches it", "right": "they catch it", "meaning": "그들이 그걸 잡아내", "note": "주어-동사 수 일치: they 뒤에는 s 없이", "example": "If I miss an error, they usually catch it.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "phenomenons", "right": "situations", "meaning": "상황들", "note": "이 맥락에선 situations가 자연스러워요. phenomenon의 복수형은 원래 phenomena", "example": "I've been in similar situations before.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "a criteria", "right": "a criterion / a requirement", "meaning": "기준 하나 / 요건", "note": "criteria는 복수형이에요. 단수는 criterion", "example": "The main criterion is whether the loan was repaid on time.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "fixations", "right": "corrections", "meaning": "정정, 고친 것", "note": "fixation은 '집착'이라는 뜻이에요", "example": "Thanks for all the corrections today.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "showing off my feelings", "right": "showing my feelings", "meaning": "감정을 드러내다", "note": "show off는 '자랑하다, 과시하다'예요", "example": "I'm not good at showing my feelings at work.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "my tendencies could be leaked", "right": "my tendencies show through", "meaning": "내 성향이 드러나", "note": "leak은 데이터 유출처럼 들려요", "example": "When I'm tired, my impatience shows through.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "It's not historized.", "right": "There's no historical record.", "meaning": "과거 기록이 없어", "note": "historize는 일상적으로 쓰지 않는 말이에요", "example": "There's no historical record of the balance before that year.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "100% pure balance", "right": "actual, verified balance", "meaning": "실제로 검증된 잔액", "note": "pure 대신 actual, verified", "example": "I want the actual, verified balance, not a derived number.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "I gave it turnkey to Moai.", "right": "I handed it off to Moai.", "meaning": "그걸 (사내 AI에) 넘겼어", "note": "turnkey는 '바로 쓸 수 있게 완성된'이라는 형용사예요. 일을 넘길 땐 hand off", "example": "I handed the formulas off to the in-house AI.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "thankful advice", "right": "helpful advice", "meaning": "도움이 되는 조언", "note": "thankful은 사람이 '고마워하는' 거예요", "example": "That was really helpful advice.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "productive advice", "right": "practical advice", "meaning": "실용적인 조언", "note": "조언에는 practical이 자연스러워요", "example": "She gave me some practical advice on double-checking.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "hardship (for a work task)", "right": "a real struggle / a headache", "meaning": "골칫거리, 힘든 일", "note": "hardship은 생계 곤란처럼 너무 무거운 말이에요", "example": "Reconciling the balances has been a real headache.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "agony / agony's shortcomings", "right": "something on my mind / my struggles", "meaning": "고민, 신경 쓰이는 것", "note": "agony는 극심한 고통이라 너무 무거워요", "example": "There's something on my mind I wanted to talk about.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "getting the hang of my temper", "right": "keeping my temper in check", "meaning": "화를 다스리다", "note": "get the hang of는 '요령을 익히다'예요", "example": "I'm working on keeping my temper in check when I'm stressed.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "I was naive about checking.", "right": "I was overconfident about checking.", "meaning": "확인을 너무 자신만만하게 했어", "note": "순진하다=naive지만, 한 번만 보고 넘긴 상황엔 overconfident가 맞아요", "example": "I was overconfident and only checked the numbers once.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "novel of the novel", "right": "the newest of the new", "meaning": "신입 중의 신입", "note": "", "example": "I'm the newest of the new on my team.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "talk mate", "right": "conversation partner", "meaning": "대화 상대", "note": "", "example": "Thanks for being my conversation partner today.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "rookie", "right": "new hire", "meaning": "신입 사원", "note": "rookie도 틀린 건 아니지만 회사에선 new hire가 더 자연스러워요", "example": "As a new hire, I'm still learning the systems.", "mastered": false},
+{"date": "2026-11-15", "kind": "correction", "wrong": "move on another conversation", "right": "move on to another topic", "meaning": "다른 얘기로 넘어가다", "note": "move on 뒤에 to가 필요해요", "example": "Okay, let's move on to another topic.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "repayment / repaid on time", "meaning": "상환 / 제때 상환된", "note": "배운 뒤 바로 잘 썼어요 ✓", "example": "I need to check whether each loan was repaid on time.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "DRM-encrypted", "meaning": "DRM 걸린, 암호화된 (보안 프로그램)", "note": "", "example": "Some files are DRM-encrypted, so the AI can't read them.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "normally", "meaning": "평소에", "note": "", "example": "I'm normally pretty calm, but this week was different.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "first", "meaning": "먼저", "note": "", "example": "Let me check the source documents first.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "fundamental", "meaning": "본질적인, 근본적인", "note": "", "example": "The fundamental problem is the data, not the formulas.", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "on a different note / side note", "meaning": "다른 얘긴데", "note": "화제를 바꿀 때", "example": "On a different note, how was your weekend?", "mastered": false},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "let things slide", "meaning": "흘려보내다, 그냥 넘어가다", "note": "처음부터 잘 썼어요 ✓", "example": "Sometimes it's better to just let things slide.", "mastered": true},
+{"date": "2026-11-15", "kind": "new", "wrong": "", "right": "vicious cycle", "meaning": "악순환", "note": "잘 썼어요 ✓", "example": "Stress and mistakes can turn into a vicious cycle.", "mastered": true},
+{"date": "2026-11-13", "kind": "correction", "wrong": "get on track / keep track on", "right": "keep track of", "meaning": "~을 계속 파악·관리하다", "note": "🔁 4번 이상 반복한 실수. 'get on track'은 '정상 궤도로 돌아오다'라는 다른 뜻이에요", "example": "It's hard to keep track of every drawdown and repayment.", "mastered": true},
+{"date": "2026-11-13", "kind": "correction", "wrong": "I want to reserve my English.", "right": "I want to preserve my English.", "meaning": "영어 실력을 유지하고 싶어", "note": "reserve는 '예약하다/따로 남겨두다', preserve는 '지키다/유지하다'", "example": "I practice every week to preserve my English.", "mastered": true},
+{"date": "2026-11-13", "kind": "correction", "wrong": "at the first place", "right": "in the first place", "meaning": "애초에", "note": "🔁 자주 틀림. 전치사는 at이 아니라 in", "example": "Why wasn't the balance tracked in the first place?", "mastered": true},
+{"date": "2026-11-13", "kind": "correction", "wrong": "It doesn't even up.", "right": "It doesn't add up. / It doesn't reconcile.", "meaning": "숫자가 안 맞아 / 앞뒤가 안 맞아", "note": "합계가 안 맞을 때도, 이야기가 말이 안 될 때도 써요", "example": "Drawdowns minus repayments just don't add up to the actual balance.", "mastered": false},
+{"date": "2026-11-13", "kind": "correction", "wrong": "beyond the laws", "right": "against regulations", "meaning": "규정 위반인, 규정에 어긋나는", "note": "'규정에 어긋나는'은 against를 써요. 배운 뒤 바로 잘 썼어요 ✓", "example": "Sharing internal data outside the firm is against regulations.", "mastered": false},
+{"date": "2026-11-13", "kind": "correction", "wrong": "happy cat", "right": "social butterfly", "meaning": "사교성 좋은 사람, 인싸", "note": "", "example": "I'm not really a social butterfly, but I enjoy small get-togethers.", "mastered": false},
+{"date": "2026-11-13", "kind": "correction", "wrong": "my tension drowns down", "right": "my energy drops", "meaning": "기운이 떨어져", "note": "'텐션'은 콩글리시라 energy를 써요", "example": "By Friday afternoon, my energy really drops.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "It's been a rough week. It's not you.", "meaning": "이번 주가 힘들었어, 너 때문이 아니야", "note": "스트레스로 예민해졌을 때 가까운 사람에게 하는 말", "example": "Sorry I snapped earlier. It's been a rough week. It's not you.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "got told off / got a talking-to", "meaning": "혼났다", "note": "talking-to가 조금 더 부드러운 느낌이에요", "example": "I got told off by my mentor for a data-entry mistake.", "mastered": false},
+{"date": "2026-11-13", "kind": "correction", "wrong": "It's keep on happening.", "right": "It keeps (on) happening.", "meaning": "반복되다", "note": "🔁 자주 틀림. it's를 빼요. recur도 같은 뜻", "example": "The same mistakes keep happening when I check only once.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "FSS (Financial Supervisory Service)", "meaning": "금융감독원", "note": "", "example": "We submit the CPC data to the FSS every month.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "borrower", "meaning": "차주", "note": "", "example": "Each deal lists the borrower and the agent bank.", "mastered": true},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "agent bank", "meaning": "대리금융기관", "note": "", "example": "The agent bank sends us the repayment schedule.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "total loan amount / exposure", "meaning": "(대출) 총금액", "note": "exposure는 '위험 노출액'이라는 뜻으로 금융권에서 자주 써요", "example": "What's our total exposure to this deal?", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "in parallel / juggle A alongside B", "meaning": "병렬적으로, 동시에 여러 일 하기", "note": "", "example": "I'm juggling the CPC report alongside the automation project.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "make excuses", "meaning": "핑계 대다", "note": "", "example": "I don't want to make excuses, but the data was incomplete.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "a bit down / feeling sorry for myself", "meaning": "서글프다", "note": "", "example": "I stayed late on a Friday and felt a bit down.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "optimisation / automate", "meaning": "최적화 / 자동화하다", "note": "", "example": "I'm trying to automate the portfolio file.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "leak internal data", "meaning": "내부 자료를 유출하다", "note": "", "example": "We can't risk leaking internal data outside the firm.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "investment portfolio status", "meaning": "투자자산 현황", "note": "", "example": "I'm automating the investment portfolio status file.", "mastered": true},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "size / scale", "meaning": "규모", "note": "", "example": "The scale of the deal is much bigger than I expected.", "mastered": true},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "what trips me up / holds me back", "meaning": "발목을 잡다", "note": "", "example": "What trips me up is the missing historical data.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "incorporate / apply (feedback)", "meaning": "(피드백을) 반영하다", "note": "", "example": "I'll incorporate your feedback into the next version.", "mastered": true},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "outstanding balance", "meaning": "잔액", "note": "", "example": "What was the outstanding balance as of June 30?", "mastered": true},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "drawdown", "meaning": "인출", "note": "", "example": "The borrower made another drawdown last month.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "facility limit / commitment", "meaning": "상한 (대출 한도)", "note": "", "example": "Has the borrower drawn up to the facility limit?", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "context", "meaning": "맥락", "note": "", "example": "I need more context on why the balance changed.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "get on edge / irritable", "meaning": "예민해지다", "note": "", "example": "When work is stressful, I get on edge with people close to me.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "shortcomings", "meaning": "부족함, 단점", "note": "", "example": "I'm trying to accept my shortcomings and improve.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "keep my composure", "meaning": "평정심을 유지하다", "note": "", "example": "I tried to keep my composure during the meeting.", "mastered": true},
+{"date": "2026-11-13", "kind": "correction", "wrong": "perceive things as it is", "right": "take things at face value", "meaning": "(말을) 곧이곧대로 받아들이다", "note": "", "example": "I should take his comments at face value.", "mastered": false},
+{"date": "2026-11-13", "kind": "new", "wrong": "", "right": "take things the wrong way", "meaning": "삐뚤게 보다, 오해해서 받아들이다", "note": "", "example": "I've been taking things the wrong way lately.", "mastered": false}
+]
+</script>
+
+<style>
+:root {
+  --bg: #f3f5f9; --paper: #ffffff; --fg: #172033; --muted: #5b6579; --line: #dde2ec;
+  --ink: #2747c9; --ink-soft: #e6ebfb; --pen: #c8323e; --pen-soft: #fbe7e9; --hl: #ffe266; --ok: #1f8a5b;
+  --f-display: "Bricolage Grotesque", "Noto Sans KR", system-ui, sans-serif;
+  --f-body: "Noto Sans KR", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-en: "Spectral", Georgia, "Times New Roman", serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11151d; --paper: #1a202b; --fg: #e8ecf4; --muted: #9aa4b8; --line: #2c3442;
+    --ink: #8aa2ff; --ink-soft: #222c47; --pen: #ff7b84; --pen-soft: #3a1f25; --hl: #6b5a12; --ok: #5fd39c; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11151d; --paper: #1a202b; --fg: #e8ecf4; --muted: #9aa4b8; --line: #2c3442;
+  --ink: #8aa2ff; --ink-soft: #222c47; --pen: #ff7b84; --pen-soft: #3a1f25; --hl: #6b5a12; --ok: #5fd39c; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 64px; }
+header.top { display: flex; flex-direction: column; gap: 4px; padding-block: 8px 14px; }
+h1 { font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 6vw, 34px); line-height: 1.1; margin: 0; text-wrap: balance; }
+h1 .mark { background: linear-gradient(transparent 58%, var(--hl) 58%); padding: 0 2px; }
+.sub { color: var(--muted); margin: 0; font-size: 14px; }
+.stats { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.stats b { font-family: var(--f-mono); font-size: 18px; color: var(--fg); font-variant-numeric: tabular-nums; margin-right: 4px; }
+nav.tabs { position: sticky; top: 0; z-index: 5; background: var(--bg); display: flex; gap: 6px; padding-block: 10px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }
+.tab { flex: 1; font: 600 14px var(--f-body); padding: 9px 8px; border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--fg); cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+input[type="search"] { flex: 1 1 200px; min-width: 0; font: 400 15px var(--f-body); color: var(--fg); background: var(--paper); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
+.chip { font: 500 13px var(--f-body); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--paper); color: var(--muted); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink-soft); color: var(--ink); border-color: var(--ink); }
+.day { margin: 22px 0 8px; font: 500 12px var(--f-mono); letter-spacing: 0.06em; color: var(--muted); }
+.list { display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card.done { opacity: 0.62; }
+.card-head { display: flex; align-items: center; gap: 8px; }
+.card-head .spacer { flex: 1; }
+.kind { font: 500 11px var(--f-mono); letter-spacing: 0.05em; padding: 2px 8px; border-radius: 6px; }
+.kind.correction { color: var(--pen); background: var(--pen-soft); }
+.kind.new { color: var(--ink); background: var(--ink-soft); }
+.icon-btn { border: 0; background: transparent; color: var(--muted); cursor: pointer; padding: 6px; border-radius: 8px; font-size: 15px; line-height: 1; min-width: 32px; min-height: 32px; }
+.icon-btn:hover { background: var(--bg); color: var(--fg); }
+.icon-btn.on { color: var(--ok); }
+.wrong { font-family: var(--f-en); font-size: 16px; color: var(--pen); text-decoration: line-through; text-decoration-thickness: 1.5px; overflow-wrap: anywhere; }
+.right { font-family: var(--f-en); font-weight: 600; font-size: 19px; line-height: 1.4; overflow-wrap: anywhere; }
+.right mark { background: linear-gradient(transparent 55%, var(--hl) 55%); color: inherit; }
+.meaning { font-size: 14.5px; }
+.note { font-size: 13.5px; color: var(--muted); }
+.example { font-family: var(--f-en); font-style: italic; font-size: 15px; color: var(--muted); border-left: 2px solid var(--line); padding-left: 10px; overflow-wrap: anywhere; text-align: left; }
+.empty { background: var(--paper); border: 1px dashed var(--line); border-radius: 14px; padding: 24px 18px; color: var(--muted); }
+.btn { font: 600 14px var(--f-body); padding: 10px 16px; border-radius: 10px; border: 1px solid var(--fg); background: var(--fg); color: var(--bg); cursor: pointer; }
+.btn.ghost { background: transparent; color: var(--fg); border-color: var(--line); }
+.btn.small { padding: 5px 10px; font-size: 13px; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.review-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.counter { font: 500 13px var(--f-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.flash { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 28px 20px; min-height: 260px; display: flex; flex-direction: column; gap: 14px; justify-content: center; text-align: center; cursor: pointer; }
+.q-label { font: 500 11px var(--f-mono); letter-spacing: 0.08em; color: var(--muted); }
+.q { font-size: 18px; font-weight: 500; overflow-wrap: anywhere; }
+.q.en { font-family: var(--f-en); color: var(--pen); text-decoration: line-through; }
+.a { border-top: 1px dashed var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 6px; }
+.hint { font-size: 13px; color: var(--muted); }
+.save-note { font-size: 12.5px; color: var(--muted); margin-top: 18px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>영어회화 <span class="mark">표현 노트</span></h1>
+    <p class="sub">Claude가 고쳐준 문장과 새로 알려준 표현 모음</p>
+    <div class="stats">
+      <span><b id="st-total">0</b>전체</span>
+      <span><b id="st-week">0</b>최근 7일</span>
+      <span><b id="st-done">0</b>외움</span>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab" role="tab" id="tab-list" aria-selected="true" data-view="list">목록</button>
+    <button class="tab" role="tab" id="tab-review" aria-selected="false" data-view="review">복습</button>
+  </nav>
+
+  <section id="view-list">
+    <div class="toolbar"><input type="search" id="q" placeholder="검색 (영어/한국어)" aria-label="검색"></div>
+    <div class="toolbar" id="filters">
+      <button class="chip" data-f="all" aria-pressed="true">전체</button>
+      <button class="chip" data-f="correction" aria-pressed="false">정정</button>
+      <button class="chip" data-f="new" aria-pressed="false">새 표현</button>
+      <button class="chip" data-f="repeat" aria-pressed="false">🔁 자주 틀림</button>
+      <button class="chip" data-f="todo" aria-pressed="false">아직 못 외움</button>
+    </div>
+    <div id="list"></div>
+    <p class="save-note">✓ 체크는 이 화면에서만 바뀌어요. 계속 남기려면 Claude에게 "○○ 외웠어"라고 말해 주세요.</p>
+  </section>
+
+  <section id="view-review" hidden>
+    <div class="row">
+      <button class="chip" data-r="todo" aria-pressed="true">못 외운 것만</button>
+      <button class="chip" data-r="all" aria-pressed="false">전부</button>
+    </div>
+    <div class="review-bar">
+      <span class="counter" id="rv-count">0 / 0</span>
+      <button class="btn ghost small" id="rv-shuffle">섞기</button>
+    </div>
+    <div id="rv-card"></div>
+    <div class="review-bar">
+      <button class="btn ghost" id="rv-prev">이전</button>
+      <div class="row">
+        <button class="btn ghost" id="rv-done">외웠어요</button>
+        <button class="btn" id="rv-next">다음</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const $$ = s => [...document.querySelectorAll(s)];
+  const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9' ]/g, " ").replace(/\s+/g, " ").trim();
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  let raw = [];
+  try { raw = JSON.parse(document.getElementById("phrases").textContent); } catch (e) { raw = []; }
+  const items = raw.filter(x => x && x.right).map((x, i) => ({ ...x, id: "p" + i, kind: x.kind === "correction" ? "correction" : "new" }));
+
+  // 이 화면에서 누른 체크만 기억 (저장이 안 되는 환경이면 조용히 무시)
+  const KEY = "phrasebook-mastered";
+  let local = {};
+  try { local = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) {}
+  const isDone = it => (norm(it.right) in local) ? local[norm(it.right)] : !!it.mastered;
+  const setDone = (it, v) => { local[norm(it.right)] = v; try { localStorage.setItem(KEY, JSON.stringify(local)); } catch (e) {} };
+
+  const canSpeak = "speechSynthesis" in window;
+  function speak(it) {
+    if (!canSpeak) return;
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance([it.right, it.example].filter(Boolean).join(". "));
+      u.lang = "en-US"; u.rate = 0.95;
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+
+  const state = { view: "list", filter: "all", q: "", rvMode: "todo", order: [], idx: 0, show: false };
+
+  function card(it) {
+    const done = isDone(it);
+    return `<article class="card ${done ? "done" : ""}">
+      <div class="card-head"><span class="kind ${it.kind}">${it.kind === "correction" ? "정정" : "새 표현"}</span><span class="spacer"></span>
+        ${canSpeak ? `<button class="icon-btn" data-act="speak" data-id="${it.id}" aria-label="발음 듣기" title="발음 듣기">🔊</button>` : ""}
+        <button class="icon-btn ${done ? "on" : ""}" data-act="toggle" data-id="${it.id}" aria-label="${done ? "외움 해제" : "외웠어요"}" title="${done ? "외움 해제" : "외웠어요"}">${done ? "✓" : "○"}</button>
+      </div>
+      ${it.kind === "correction" && it.wrong ? `<div class="wrong">${esc(it.wrong)}</div>` : ""}
+      <div class="right"><mark>${esc(it.right)}</mark></div>
+      ${it.meaning ? `<div class="meaning">${esc(it.meaning)}</div>` : ""}
+      ${it.note ? `<div class="note">${esc(it.note)}</div>` : ""}
+      ${it.example ? `<div class="example">${esc(it.example)}</div>` : ""}
+    </article>`;
+  }
+
+  function stats() {
+    const cut = new Date(Date.now() - 6 * 864e5).toISOString().slice(0, 10);
+    $("#st-total").textContent = items.length;
+    $("#st-week").textContent = items.filter(i => i.date && i.date >= cut).length;
+    $("#st-done").textContent = items.filter(isDone).length;
+  }
+
+  function renderList() {
+    const q = norm(state.q), qk = state.q.trim();
+    const rows = items.filter(it => {
+      if (state.filter === "correction" && it.kind !== "correction") return false;
+      if (state.filter === "new" && it.kind !== "new") return false;
+      if (state.filter === "repeat" && !String(it.note).includes("🔁")) return false;
+      if (state.filter === "todo" && isDone(it)) return false;
+      if (!qk) return true;
+      const hay = [it.wrong, it.right, it.meaning, it.note, it.example].join(" ");
+      return norm(hay).includes(q) || hay.includes(qk);
+    });
+    if (!items.length) { $("#list").innerHTML = `<div class="empty">아직 표현이 없어요. 영어회화가 끝나면 Claude에게 이 노트에 추가해 달라고 하세요.</div>`; return; }
+    if (!rows.length) { $("#list").innerHTML = `<div class="empty">조건에 맞는 표현이 없어요.</div>`; return; }
+    let html = "", last = null;
+    for (const it of rows) {
+      const d = it.date || "날짜 없음";
+      if (d !== last) { if (last !== null) html += `</div>`; html += `<div class="day">${esc(d)}</div><div class="list">`; last = d; }
+      html += card(it);
+    }
+    $("#list").innerHTML = html + `</div>`;
+  }
+
+  const pool = () => items.filter(i => state.rvMode === "all" || !isDone(i));
+  function shuffle() {
+    const ids = pool().map(i => i.id);
+    for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
+    state.order = ids; state.idx = 0; state.show = false;
+  }
+  function renderReview() {
+    const map = new Map(pool().map(i => [i.id, i]));
+    state.order = state.order.filter(id => map.has(id));
+    if (state.idx >= state.order.length) state.idx = Math.max(0, state.order.length - 1);
+    const n = state.order.length;
+    $("#rv-count").textContent = n ? `${state.idx + 1} / ${n}` : "0 / 0";
+    $("#rv-prev").disabled = !n || state.idx === 0;
+    $("#rv-next").disabled = !n; $("#rv-done").disabled = !n;
+    if (!n) { $("#rv-card").innerHTML = `<div class="empty">복습할 표현을 다 외웠어요. ‘전부’를 누르면 다시 볼 수 있어요.</div>`; return; }
+    const it = map.get(state.order[state.idx]);
+    $("#rv-done").textContent = isDone(it) ? "외움 해제" : "외웠어요";
+    const corr = it.kind === "correction" && it.wrong;
+    const q = corr
+      ? `<span class="q-label">이 말을 고쳐보세요</span><div class="q en">${esc(it.wrong)}</div>`
+      : `<span class="q-label">영어로 말해보세요</span><div class="q">${esc(it.meaning || it.note)}</div>`;
+    const a = state.show
+      ? `<div class="a"><div class="right"><mark>${esc(it.right)}</mark></div>${corr && it.meaning ? `<div class="meaning">${esc(it.meaning)}</div>` : ""}${it.note ? `<div class="note">${esc(it.note)}</div>` : ""}${it.example ? `<div class="example">${esc(it.example)}</div>` : ""}${canSpeak ? `<div><button class="btn ghost small" data-act="speak" data-id="${it.id}">🔊 듣기</button></div>` : ""}</div>`
+      : `<span class="hint">탭해서 정답 보기</span>`;
+    $("#rv-card").innerHTML = `<div class="flash" id="flash" tabindex="0" role="button" aria-label="정답 보기">${q}${a}</div>`;
+  }
+
+  function render() {
+    stats();
+    for (const v of ["list", "review"]) {
+      $("#view-" + v).hidden = state.view !== v;
+      $("#tab-" + v).setAttribute("aria-selected", String(state.view === v));
+    }
+    $$("#filters .chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.f === state.filter)));
+    $$("[data-r]").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.r === state.rvMode)));
+    state.view === "list" ? renderList() : renderReview();
+  }
+
+  $$(".tab").forEach(t => t.addEventListener("click", () => { state.view = t.dataset.view; if (state.view === "review" && !state.order.length) shuffle(); render(); }));
+  $("#filters").addEventListener("click", e => { const c = e.target.closest(".chip"); if (c) { state.filter = c.dataset.f; render(); } });
+  $("#q").addEventListener("input", e => { state.q = e.target.value; renderList(); });
+  $$("[data-r]").forEach(c => c.addEventListener("click", () => { state.rvMode = c.dataset.r; shuffle(); render(); }));
+  $("#rv-shuffle").addEventListener("click", () => { shuffle(); render(); });
+  $("#rv-prev").addEventListener("click", () => { state.idx = Math.max(0, state.idx - 1); state.show = false; render(); });
+  $("#rv-next").addEventListener("click", () => { const n = state.order.length; if (n) { state.idx = (state.idx + 1) % n; state.show = false; render(); } });
+  $("#rv-done").addEventListener("click", () => { const it = items.find(i => i.id === state.order[state.idx]); if (it) { setDone(it, !isDone(it)); state.show = false; render(); } });
+
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-act]");
+    if (b) {
+      const it = items.find(i => i.id === b.dataset.id); if (!it) return;
+      if (b.dataset.act === "speak") speak(it);
+      if (b.dataset.act === "toggle") { setDone(it, !isDone(it)); render(); }
+      return;
+    }
+    if (e.target.closest("#flash")) { state.show = !state.show; renderReview(); }
+  });
+  document.addEventListener("keydown", e => {
+    if (state.view !== "review" || e.target.matches("input")) return;
+    if (e.key === " " || e.key === "Enter") { e.preventDefault(); state.show = !state.show; renderReview(); }
+    if (e.key === "ArrowRight") $("#rv-next").click();
+    if (e.key === "ArrowLeft") $("#rv-prev").click();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
